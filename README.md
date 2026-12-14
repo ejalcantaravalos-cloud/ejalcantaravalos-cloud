@@ -1,13 +1,13 @@
 <div align="center">
 
-  <img src="URL_DE_TU_BANNER" width="100%" alt="Lavender raven banner"/>
+  <img src="cuervito.JPEG" width="100%" alt="Lavender raven banner"/>
 
   <h1>Hi, I'm Eri 💜</h1>
 
   <h3>Computer Systems Engineering Student</h3>
 
   <p>
-    <i>Software Development · Problem Solving · Continuous Learning</i>
+    <i>Software Development Junior· Problem Solving · Continuous Learning</i>
   </p>
 
   <img src="https://img.shields.io/badge/Focus-Software%20Development-C7B2E8?style=flat-square" />
