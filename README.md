@@ -43,7 +43,7 @@
 <table align="center" style="width: 100%; max-width: 800px; border-collapse: collapse;">
   <tr>
     <td style="background-color: rgba(111, 78, 55, 0.05); border: 1px solid #dcd1ee; border-radius: 12px; padding: 25px;">
-      <h3 align="center" style="color: #6F4E37; margin-top: 0;">💻 Tech Stack</h3>
+      <h3 align="center" style="color: #6F4E37; margin-top: 0;">Tech Stack</h3>
       <div align="center">
         <img src="https://skillicons.dev/icons?i=js,cs,nodejs,express,docker,git,github,mysql&theme=light" />
       </div>
@@ -79,7 +79,7 @@
 <table align="center" style="width: 100%; max-width: 800px; border-collapse: collapse;">
   <tr>
     <td style="background-color: rgba(111, 78, 55, 0.05); border: 1px solid #e6dcf5; border-radius: 12px; padding: 25px;">
-      <h3 align="center" style="color: #6F4E37; margin-top: 0;">📖 Currently Learning</h3>
+      <h3 align="center" style="color: #6F4E37; margin-top: 0;">Currently Learning</h3>
       <ul>
         <li>🌱 Software development best practices.</li>
         <li>🗄️ Database design.</li>
