@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="cuervito.JPEG" width="100%" alt="Lavender raven banner"/>
+  <img src="cuervito.jpeg" width="100%" alt="Lavender raven banner"/>
 
   <h1>Hi, I'm Eri 💜</h1>
 
