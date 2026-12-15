@@ -23,7 +23,7 @@
 <!-- CONTENEDOR ABOUT ME -->
 <table align="center" style="width: 100%; max-width: 800px; border-collapse: collapse;">
   <tr>
-    <td style="background-color: rgba(199, 178, 232, 0.1); border: 1px solid #e6dcf5; border-radius: 12px; padding: 25px;">
+    <td style="background-color: rgba(199, 178, 232, 0.3); border: 1px solid #e6dcf5; border-radius: 12px; padding: 25px;">
       <h3 align="center" style="color: #8B7B8B; margin-top: 0;">🪶 About Me 🪶</h3>
       <p align="center">
         I'm a Computer Systems Engineering student interested in <br/>
